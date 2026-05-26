@@ -1,0 +1,3 @@
+git is useful for version control and tracks changes 
+it helps in backup and recovery
+it helps in developing projects.

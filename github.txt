@@ -1,0 +1,5 @@
+git helps in version control and updates the changes.
+git helps in restoring previous versions.
+It is fast and efficient.
+github is useful in hosting repositories and enables developers for team collaboration.
+It is used to share projects.
